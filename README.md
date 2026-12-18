@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Emmanuel Nwani
 
-<!--
-**emmanuel12-creator/emmanuel12-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst based in Lagos, Nigeria.
+I use Python, Pandas and Jupyter Notebook to clean and analyze data.
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Pandas
+- Jupyter Notebook
+- Matplotlib
+- SQL (Learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ ## Currently
+- Building data analysis projects
+- Open to remote Data Analyst and AI Trainer roles
+
+## Connect
+- LinkedIn:https://www.linkedin.com/in/emmanuel-nwani-73568b38a
